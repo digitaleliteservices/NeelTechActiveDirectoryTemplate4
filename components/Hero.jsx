@@ -89,63 +89,63 @@ const Hero = () => {
 
   const benefitSlides = [
     {
-      title: "From Learning to Leadership",
-      subtitle: "90-Day Transformation",
+      title: "Industry-Focused Training",
+      subtitle: "Active Directory Mastery",
       description:
-        "Join 5,000+ professionals who transformed their careers. Average salary uplift: ₹8-12 LPA.",
+        "Gain practical knowledge and real-time skills with industry-focused Active Directory training in Bangalore designed for career success.",
       icon: <Trophy className="w-8 h-8" />,
       gradient: "from-amber-500 to-orange-500",
-      stat: "94% Success Rate",
+      stat: "Practical Focus",
+      emotion: "expertise",
+    },
+    {
+      title: "Real-Time Project Skills",
+      subtitle: "Hands-on Implementation",
+      description:
+        "Learn from industry experts and work on real-time server scenarios, troubleshooting exercises, and domain management tasks.",
+      icon: <Shield className="w-8 h-8" />,
+      gradient: "from-blue-600 to-cyan-500",
+      stat: "Live Lab Access",
       emotion: "confidence",
     },
     {
-      title: "Microsoft-Guaranteed Skills",
-      subtitle: "Enterprise Ready",
+      title: "Placement Assistance",
+      subtitle: "Secure Your Future",
       description:
-        "Learn directly from Microsoft Certified Trainers with 10+ years industry experience.",
-      icon: <Shield className="w-8 h-8" />,
-      gradient: "from-blue-600 to-cyan-500",
-      stat: "500+ Projects",
-      emotion: "trust",
-    },
-    {
-      title: "Career Acceleration Program",
-      subtitle: "3-5x Faster Growth",
-      description:
-        "Structured path from Systems Admin to Cloud Architect in 12 months.",
+        "Get comprehensive placement support, resume preparation, and interview guidance to secure opportunities in top IT companies.",
       icon: <TrendingUp className="w-8 h-8" />,
       gradient: "from-emerald-500 to-green-400",
-      stat: "₹15-25 LPA Pathway",
+      stat: "100% Support",
       emotion: "ambition",
     },
   ];
 
   const roles = [
     {
-      title: "Cloud Architect",
-      salary: "₹18-25 LPA",
+      title: "Windows Administrator",
+      salary: "₹8-15 LPA",
       demand: "High",
       icon: <Globe className="w-5 h-5" />,
       color: "from-blue-500 to-cyan-400",
     },
     {
-      title: "DevOps Engineer",
-      salary: "₹15-22 LPA",
+      title: "System Administrator",
+      salary: "₹10-18 LPA",
       demand: "Very High",
       icon: <Zap className="w-5 h-5" />,
       color: "from-purple-500 to-pink-400",
     },
     {
-      title: "Infrastructure Lead",
-      salary: "₹20-30 LPA",
-      demand: "Medium",
+      title: "Infrastructure Engineer",
+      salary: "₹12-20 LPA",
+      demand: "High",
       icon: <Target className="w-5 h-5" />,
       color: "from-emerald-500 to-teal-400",
     },
     {
-      title: "Solutions Expert",
-      salary: "₹25-40 LPA",
-      demand: "High",
+      title: "Cloud & Server Admin",
+      salary: "₹15-25 LPA",
+      demand: "Very High",
       icon: <Brain className="w-5 h-5" />,
       color: "from-orange-500 to-amber-400",
     },
@@ -338,11 +338,11 @@ const Hero = () => {
           <div className="emotional-headline space-y-6 mb-12">
             <h1 className="text-3xl md:text-6xl lg:text-6xl font-black mt-[46px] leading-tight">
               <span className="md:hidden bg-gradient-to-r  from-slate-900 via-blue-800 to-slate-900 bg-clip-text text-transparent">
-                Active Directory<br /> Two Days Workshop
+                Active Directory Training in Bangalore
 
               </span>
               <span className="hidden md:block bg-gradient-to-r mt-14 md:mt-12 from-slate-900 via-blue-800 to-slate-900 bg-clip-text text-transparent">
-                Active Directory Two Days Workshop
+                Active Directory Training in Bangalore
 
               </span>
               {/* <span className="block bg-gradient-to-r from-orange-600 via-amber-500 to-orange-600 bg-clip-text text-transparent mt-2">
@@ -350,69 +350,47 @@ const Hero = () => {
               </span> */}
             </h1>
 
-            <p className="text-xl text-slate-700 max-w-3xl mx-auto leading-relaxed">
-              Stop dreaming about a better career. Start building it. Join
-              India's most
+            <p className="text-xl text-slate-700 max-w-4xl mx-auto leading-relaxed">
+              Neel Technologies offers industry-focused
               <span className="font-bold text-blue-700">
                 {" "}
-                intelligent Active Directory Infrastructure
+                Active Directory training in Bangalore
               </span>{" "}
-              that understands your ambitions.
+              designed to help students and professionals gain
+              <span className="font-bold text-[#F39200]"> practical knowledge and real-time skills</span>. 
+              Our expert-led curriculum matches current enterprise requirements, focusing on 
+              <span className="font-bold text-blue-700"> hands-on practical implementation</span> to help you become 
+              <span className="font-bold text-[#F39200]"> job-ready</span> for high-demand roles in 
+              <span className="font-bold text-blue-700"> Windows Server administration</span>.
             </p>
+            {/* <p className="mt-6 text-slate-600 font-medium italic">
+              "With digital transformation increasing across industries, professionals with Windows Server and Active Directory expertise continue to be in strong demand."
+            </p> */}
           </div>
 
-          {/* Psychological Trigger: Social Proof */}
-          <div className="flex flex-col md:flex-row items-center justify-center gap-6 mb-12">
-            <div className="flex items-center space-x-4">
-              <div className="flex -space-x-3">
-                {successStories.map((story, i) => (
-                  <div
-                    key={i}
-                    className="w-12 h-12 rounded-full bg-gradient-to-r from-blue-500 to-cyan-500 border-2 border-white shadow-lg flex items-center justify-center text-white font-bold text-sm cursor-pointer transform hover:scale-125 transition-all duration-300"
-                    onMouseEnter={() => setHoveredRole(i)}
-                    onMouseLeave={() => setHoveredRole(null)}
-                  >
-                    {story.avatar}
-                    {hoveredRole === i && (
-                      <div className="absolute -top-14 bg-slate-900 text-white text-xs px-3 py-2 rounded-lg shadow-xl whitespace-nowrap">
-                        <div className="font-bold">{story.name}</div>
-                        <div className="text-amber-400">{story.salary}</div>
-                        <div className="text-slate-300 text-xs">
-                          {story.company}
-                        </div>
-                      </div>
-                    )}
-                  </div>
-                ))}
+          {/* <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mb-16">
+            {[
+              "Windows Server",
+              "AD Configuration",
+              "Domain Controllers",
+              "Group Policies",
+              "DNS & DHCP",
+              "Site Services",
+              "File Security",
+              "Backup & Restore",
+              "FSMO Roles",
+              "PowerShell AD"
+            ].map((topic, i) => (
+              <div key={i} className="flex items-center space-x-2 bg-white/50 backdrop-blur-sm px-4 py-3 rounded-xl border border-slate-200 shadow-sm">
+                <CheckCircle className="w-4 h-4 text-emerald-500" />
+                <span className="text-xs font-bold text-slate-700">{topic}</span>
               </div>
-              <div>
-                <div className="text-2xl font-black text-slate-900">3,000+</div>
-                <div className="text-sm text-slate-600">
-                  Transformed Careers
-                </div>
-              </div>
-            </div>
-
-            <div className="h-12 w-px bg-gradient-to-b from-transparent via-slate-300 to-transparent hidden md:block"></div>
-
-            <div className="flex items-center space-x-4">
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-r from-emerald-500 to-green-400 flex items-center justify-center shadow-lg">
-                <TrendingUp className="w-8 h-8 text-white" />
-              </div>
-              <div>
-                <div className="text-2xl font-black text-slate-900">
-                  ₹8-12 LPA
-                </div>
-                <div className="text-sm text-slate-600">
-                  Average Salary Uplift
-                </div>
-              </div>
-            </div>
-          </div>
+            ))}
+          </div> */}
         </div>
 
         {/* Interactive Benefits Carousel */}
-        <div className="relative max-w-5xl mx-auto mb-16">
+        <div className="relative max-w-6xl mx-auto mb-16">
           <div className="relative bg-gradient-to-br from-white/95 to-white/90 backdrop-blur-sm rounded-3xl shadow-2xl shadow-blue-100/50 border border-white/50 overflow-hidden">
             {benefitSlides.map((slide, index) => (
               <div

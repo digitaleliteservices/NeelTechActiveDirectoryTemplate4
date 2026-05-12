@@ -259,9 +259,12 @@ const DiscountModal = ({ onCloseComplete }) => {
           >
             <div className="flex items-center gap-2">
               <span className="uppercase tracking-widest">
-                Join Two Days Workshop at ₹39
+                Join Now
               </span>
-              <span className="line-through text-slate-400 text-sm">₹999</span>
+              {/* <span className="line-through text-slate-400 text-sm">₹999</span> */}
+              {/* <span className="text-yellow-300 text-base font-extrabold hover:text-blue-900">
+                  ₹39
+                </span> */}
             </div>
 
             <ArrowRight

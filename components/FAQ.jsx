@@ -45,6 +45,14 @@ const FAQ = () => {
     {
       q:"What kind of practical projects will I complete during this course?",
       a:"You will work on real-world projects such as configuring Active Directory services, managing network infrastructure (DNS, DHCP), deploying storage solutions like Blob and Disk storage, setting up virtualization with Hyper-V, and securing Windows servers."
+    },
+    {
+      q: "Why is Active Directory training important for an IT career?",
+      a: "Active Directory is the backbone of enterprise IT infrastructure, used for managing users, security policies, and network resources. Mastering AD opens doors to high-demand roles like System Administrator, Cloud Architect, and Infrastructure Lead."
+    },
+    {
+      q: "Does Neel Technologies provide placement support after the course?",
+      a: "Yes, we provide comprehensive placement assistance including resume preparation, interview guidance, technical mock sessions, and job referrals to help candidates secure opportunities in top IT companies."
     }
   ];
 

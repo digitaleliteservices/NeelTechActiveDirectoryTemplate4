@@ -10,7 +10,7 @@ if (!rootElement) {
 
 ReactDOM.createRoot(rootElement).render(
   <React.StrictMode>
-    <BrowserRouter basename="/active-directory">
+    <BrowserRouter basename="/active-directory-training-in-bangalore">
       <App />
     </BrowserRouter>
   </React.StrictMode>

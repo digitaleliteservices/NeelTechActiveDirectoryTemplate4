@@ -86,24 +86,26 @@ const About = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
           <div className="reveal-on-scroll">
-            <div className="w-20 h-2 bg-[#005DAA] mb-10 rounded-full"></div>
-            <h4 className="text-[#F39200] font-black text-sm tracking-[0.4em] uppercase mb-6">Learn from Masters</h4>
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 mb-8 leading-[1.1] tracking-tight">
-              Bridging the gap to <br />
-              <span className="text-[#005DAA]">Cloud Solutions</span>
+            <div className="w-20 h-1 bg-[#005DAA] mb-10 rounded-full"></div>
+            <h4 className="text-[#F39200] font-black text-xs tracking-[0.4em] uppercase mb-6">Learn from Masters</h4>
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-slate-900 mb-8 leading-[1.1] tracking-tight">
+              Leading <span className="text-[#005DAA]">Active Directory Training</span> Institute in Bangalore
             </h2>
             
-            <p className="text-lg text-slate-500 leading-relaxed mb-10 font-medium">
-              The Active Directory Infrastructure is the gold standard for IT professionals. At Neel Technologies, we go beyond the slides to give you practical, enterprise-grade architecture skills that span from physical servers to the hyper-scale cloud.
+            <p className="text-lg text-slate-500 leading-relaxed mb-6 font-medium">
+              Neel Technologies is recognized as a leading <span className="font-bold text-[#005DAA]">Active Directory training institute in Bangalore</span>, offering comprehensive classroom and online training programs. Our curriculum is designed by industry experts to match current enterprise requirements, focusing on <span className="font-bold text-[#F39200]">hands-on practical implementation</span>.
+            </p>
+            <p className="text-lg text-slate-500 leading-relaxed mb-10">
+              <span className="font-bold text-slate-900">Active Directory (AD)</span> is a Microsoft technology used for managing users, computers, servers, security policies, and network resources. It acts as the backbone of enterprise IT infrastructure by enabling <span className="font-bold text-[#005DAA]">centralized authentication and access management</span>.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
               <div className="p-6 bg-white/60 backdrop-blur-md rounded-3xl border border-slate-100 hover:border-[#005DAA]/20 transition-all hover:bg-white hover:shadow-xl group">
                 <div className="w-12 h-12 bg-[#005DAA]/5 rounded-xl flex items-center justify-center text-[#005DAA] mb-4 group-hover:bg-[#005DAA] group-hover:text-white transition-all">
-                  <Target size={24} />
+                   <Target size={24} />
                 </div>
-                <h5 className="font-black text-slate-900 mb-1">Architecture Focused</h5>
-                <p className="text-sm text-slate-400 font-medium">Design systems that scale globally and securely.</p>
+                <h5 className="font-black text-slate-900 mb-1">Career Focused</h5>
+                <p className="text-sm text-slate-400 font-medium">Open doors to roles like <span className="font-bold text-[#005DAA]">System Administrator</span> and <span className="font-bold text-[#005DAA]">Windows Administrator</span>.</p>
               </div>
               <div className="p-6 bg-white/60 backdrop-blur-md rounded-3xl border border-slate-100 hover:border-[#F39200]/20 transition-all hover:bg-white hover:shadow-xl group">
                 <div className="w-12 h-12 bg-[#F39200]/5 rounded-xl flex items-center justify-center text-[#F39200] mb-4 group-hover:bg-[#F39200] group-hover:text-white transition-all">
@@ -114,7 +116,26 @@ const About = () => {
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-10 pt-10 border-t border-slate-100">
+            <div className="pt-10 border-t border-slate-100">
+               <h4 className="font-black text-slate-900 mb-6 uppercase tracking-wider text-sm">Who Can Enroll?</h4>
+               <div className="grid grid-cols-2 gap-x-8 gap-y-4">
+                  {[
+                    "Fresh graduates looking to start an IT career",
+                    "System and network administrators",
+                    "IT support professionals",
+                    "Desktop support engineers",
+                    "Cloud and infrastructure engineers",
+                    "Working professionals seeking advancement"
+                  ].map((item, i) => (
+                    <div key={i} className="flex items-center space-x-2">
+                      <div className="w-1.5 h-1.5 rounded-full bg-[#005DAA]"></div>
+                      <span className="text-sm text-slate-600 font-medium">{item}</span>
+                    </div>
+                  ))}
+               </div>
+            </div>
+
+            <div className="flex flex-wrap gap-10 pt-10 border-t border-slate-100 mt-10">
                <div className="flex items-center space-x-4 group">
                  <div className="w-11 h-11 rounded-full bg-slate-50 flex items-center justify-center text-[#005DAA] group-hover:bg-[#005DAA] group-hover:text-white transition-all">
                    <Phone size={20} />

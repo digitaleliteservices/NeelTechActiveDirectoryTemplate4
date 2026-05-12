@@ -6,154 +6,148 @@ const Syllabus = () => {
 
   const modules = [
     {
-      title: 'Microsoft Server Fundamentals, Workgroup & Domain Environments',
+      title: 'Installation and Configuration of Active Directory',
       details: `Learning Objective:
-Understand server fundamentals, workgroup and domain environments, and core server roles.
-
-Topics Covered:
-• Introduction to servers
-• Client vs Server operating systems
-• Workgroup vs Domain models
-• Domain environment setup
-• Server roles and responsibilities
-• Server installation basics
-• Server Core vs GUI`
-    },
-    {
-      title: 'Installing and Configuring Windows Server',
-      details: `Learning Objective:
-Learn how to install Windows Server and perform essential configuration tasks.
+Learn how to install Windows Server and perform essential Active Directory configuration tasks.
 
 Topics Covered:
 • Windows Server installation methods
 • GUI vs Server Core installation
 • Post-installation configuration
 • Managing server roles and features
-• Windows Admin Center overview
-• Server Manager basics
-• System updates and patching`
+• Installation of Active Directory Domain Services`
     },
     {
-      title: 'Active Directory Domain Services (AD DS)',
+      title: 'Domain Controllers and Forest Structure',
       details: `Learning Objective:
-Understand Active Directory architecture and domain management.
+Understand Active Directory architecture, domain controllers, and forest structures.
 
 Topics Covered:
 • Active Directory concepts
-• Installing AD DS
-• Domain Controllers
-• Forests, Domains, and OUs
-• FSMO roles
-• AD structure basics`
+• Domain Controllers (DC) and Read-Only Domain Controllers (RODC)
+• Forests, Domains, and Organizational Units (OU)
+• FSMO roles and placement
+• Global Catalog (GC) servers`
     },
     {
-      title: 'User and Group Management in Active Directory',
+      title: 'User, Group, and OU Management',
       details: `Learning Objective:
-Manage users, groups, and computers efficiently in AD.
+Efficiently manage users, groups, and organizational units in an enterprise environment.
 
 Topics Covered:
 • User and computer accounts
-• Group types and scopes
-• AGDLP model
+• Group types (Security vs Distribution) and scopes (Domain Local, Global, Universal)
+• OU creation and management
 • Delegation of control
-• Best practices`
+• User and Group best practices`
     },
     {
-      title: 'Group Policy Management',
+      title: 'Group Policy Configuration',
       details: `Learning Objective:
-Control and configure domain settings using Group Policies.
+Centralize management and security using Group Policy Objects (GPOs).
 
 Topics Covered:
-• Group Policy basics
+• Group Policy basics and processing order
 • Creating and linking GPOs
-• Inheritance and enforcement
-• Common user and computer policies
-• Troubleshooting GPOs`
-    },
-    {
-      title: 'Managing File Systems and Permissions',
-      details: `Learning Objective:
-Secure and manage file access using permissions.
-
-Topics Covered:
-• NTFS vs Share permissions
-• File sharing configuration
-• Permission inheritance
-• Auditing file access
-• Storage management`
+• Inheritance, enforcement, and filtering
+• Common security and desktop policies
+• Troubleshooting Group Policy issues`
     },
     {
       title: 'DNS and DHCP Configuration',
       details: `Learning Objective:
-Configure DNS and DHCP services for network operations.
+Configure and manage critical network services integrated with Active Directory.
 
 Topics Covered:
-• DNS fundamentals
-• Forward & reverse lookup zones
-• DHCP scopes and reservations
-• Redundancy and failover
-• IP address management`
+• DNS fundamentals and AD integration
+• Forward and reverse lookup zones
+• DHCP scopes, reservations, and failover
+• IP address management (IPAM)
+• Name resolution troubleshooting`
     },
     {
-      title: 'Introduction to Virtualization with Hyper-V',
+      title: 'Active Directory Sites and Services',
       details: `Learning Objective:
-Create and manage virtual machines using Hyper-V.
+Manage replication and network traffic across multiple physical locations.
 
 Topics Covered:
-• Virtualization concepts
-• Installing Hyper-V
-• Virtual switches
-• Creating and managing VMs
-• VHD/VHDX disks`
+• Site and subnet configuration
+• Site links and bridgehead servers
+• Active Directory replication process
+• Managing inter-site and intra-site replication
+• Troubleshooting replication latency`
     },
     {
-      title: 'Managing and Monitoring Server Performance',
+      title: 'File and Folder Security',
       details: `Learning Objective:
-Monitor and troubleshoot server performance.
+Secure organizational data using NTFS and Share permissions.
 
 Topics Covered:
-• Task Manager & Resource Monitor
-• Performance Monitor
-• Event Viewer
-• Health monitoring
-• Remote management`
+• NTFS vs Share permissions
+• Permission inheritance and effective access
+• Auditing file and folder access
+• Dynamic Access Control (DAC)
+• Best practices for file server security`
     },
     {
-      title: 'Security and Updates',
+      title: 'Backup and Restore of Active Directory',
       details: `Learning Objective:
-Secure Windows Server and keep it updated.
+Implement disaster recovery strategies for Active Directory.
 
 Topics Covered:
-• Windows Firewall
-• User rights and permissions
-• Account policies
-• Windows Updates
-• Windows Defender
-• BitLocker basics`
-    },
-    {
-      title: 'Backup and Disaster Recovery',
-      details: `Learning Objective:
-Protect and recover server data efficiently.
-
-Topics Covered:
-• Windows Server Backup
-• Backup scheduling
-• System State backup
-• File recovery
+• Windows Server Backup configuration
+• System State backup and recovery
+• Authoritative vs Non-authoritative restore
+• Active Directory Recycle Bin
 • Disaster recovery planning`
     },
     {
-      title: 'Introduction to PowerShell for Windows Server',
+      title: 'FSMO Roles and Operations',
       details: `Learning Objective:
-Automate administrative tasks using PowerShell.
+Master the Flexible Single Master Operation (FSMO) roles.
 
 Topics Covered:
-• PowerShell basics
-• Cmdlets and pipelines
-• Managing users and services
-• Writing simple scripts
-• Automation best practices`
+• Schema Master and Domain Naming Master
+• PDC Emulator, RID Master, and Infrastructure Master
+• Seizing and transferring FSMO roles
+• High availability for domain roles
+• Monitoring role health`
+    },
+    {
+      title: 'Server Virtualization Basics',
+      details: `Learning Objective:
+Understand the fundamentals of hosting Active Directory on virtualized environments.
+
+Topics Covered:
+• Virtualization concepts with Hyper-V
+• Creating and managing virtual Domain Controllers
+• Snapshot/Checkpoint best practices for DCs
+• Virtual switch configuration
+• Resource management for virtual servers`
+    },
+    {
+      title: 'Troubleshooting Active Directory Issues',
+      details: `Learning Objective:
+Diagnose and resolve common Active Directory and network issues.
+
+Topics Covered:
+• Using DCDIAG and Netdom tools
+• Event Viewer analysis
+• Performance Monitor for AD
+• Troubleshooting authentication failures
+• Connectivity and name resolution issues`
+    },
+    {
+      title: 'PowerShell for AD Administration',
+      details: `Learning Objective:
+Automate repetitive administrative tasks using PowerShell.
+
+Topics Covered:
+• PowerShell basics for AD
+• Cmdlets for user and group management
+• Bulk operations with CSV imports
+• Writing automation scripts
+• Best practices for secure scripting`
     }
   ];
 
@@ -172,8 +166,8 @@ Topics Covered:
             Comprehensive Syllabus
           </h2>
 
-          <p className="text-slate-500 max-w-2xl mx-auto">
-            12 practical modules designed for real-world Microsoft Server expertise.
+          <p className="text-slate-500 max-w-6xl mx-auto text-lg leading-relaxed">
+            Neel Technologies offers one of the most practical and career-oriented<span className="font-bold text-[#005DAA]"> Active Directory courses in Bangalore.</span> Our course covers essential and advanced topics required for <span className='font-bold text-[#F39200]'>real-world IT infrastructure management.</span> The training is suitable for beginners as well as experienced professionals looking to upgrade their skills.
           </p>
         </div>
 

@@ -43,57 +43,57 @@ const WhyChooseUs = () => {
 
   const features = [
     {
-      title: 'Instructor led live Training',
-      desc: 'Interactive real-time sessions with industry experts.',
+      title: 'Industry-Experienced Trainers',
+      desc: 'Learn from IT professionals with extensive knowledge of enterprise server environments.',
       icon: <Video className="text-[#005DAA]" />,
       bg: 'bg-[#005DAA]/5',
       accent: 'group-hover:bg-[#005DAA]'
     },
     {
-      title: 'Hands-on Practical Training',
-      desc: 'Focus on lab exercises and practical implementation.',
+      title: 'Practical Hands-on Training',
+      desc: 'Real-time implementation on live scenarios, server configurations, and troubleshooting.',
       icon: <Smartphone className="text-[#F39200]" />,
       bg: 'bg-[#F39200]/5',
       accent: 'group-hover:bg-[#F39200]'
     },
     {
-      title: 'Trainer Support on WhatsApp',
-      desc: 'Get your doubts cleared instantly via WhatsApp.',
+      title: 'Updated Course Curriculum',
+      desc: 'Regularly updated modules aligned with Microsoft technologies and market standards.',
       icon: <HelpCircle className="text-[#005DAA]" />,
       bg: 'bg-[#005DAA]/5',
       accent: 'group-hover:bg-[#005DAA]'
     },
     {
-      title: 'Recorded lectures on LMS',
-      desc: 'Never miss a class with our extensive video library.',
+      title: 'Flexible Training Options',
+      desc: 'Classroom, online instructor-led, and customized corporate training programs.',
       icon: <BookOpen className="text-[#F39200]" />,
       bg: 'bg-[#F39200]/5',
       accent: 'group-hover:bg-[#F39200]'
     },
     {
-      title: 'Access to Learning Portal',
-      desc: '24/7 access to curated study materials.',
-      icon: <Globe className="text-[#005DAA]" />,
+      title: 'Placement Assistance',
+      desc: 'Resume preparation, interview guidance, and job referrals to top IT companies.',
+      icon: <Briefcase className="text-[#005DAA]" />,
       bg: 'bg-[#005DAA]/5',
       accent: 'group-hover:bg-[#005DAA]'
     },
     {
-      title: 'Job Forum Access',
-      desc: 'Stay updated with the latest IT job openings.',
-      icon: <Briefcase className="text-[#F39200]" />,
+      title: 'Study Materials & Lab Guides',
+      desc: 'Comprehensive materials and access to practice labs for real-world simulation.',
+      icon: <Globe className="text-[#F39200]" />,
       bg: 'bg-[#F39200]/5',
       accent: 'group-hover:bg-[#F39200]'
     },
     {
-      title: 'Certificate from Center',
-      desc: 'Official ISO certified training completion certificate.',
+      title: 'Small Batch Sizes',
+      desc: 'Ensuring individual attention and better interaction between trainers and students.',
       icon: <CheckCircle className="text-[#005DAA]" />,
       bg: 'bg-[#005DAA]/5',
       accent: 'group-hover:bg-[#005DAA]'
     },
     {
-      title: 'Support Desk for Students',
-      desc: 'Dedicated team to help with your academic journey.',
+      title: 'Post-Course Support',
+      desc: 'Dedicated technical support after course completion to help you grow.',
       icon: <Headphones className="text-[#F39200]" />,
       bg: 'bg-[#F39200]/5',
       accent: 'group-hover:bg-[#F39200]'
@@ -128,7 +128,10 @@ const WhyChooseUs = () => {
             Our Advantage
           </div>
           <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight">World Class Training Experience</h2>
-          <div className="w-20 h-1 bg-[#F39200] mx-auto rounded-full"></div>
+          <div className="w-20 h-1 bg-[#F39200] mx-auto rounded-full mb-8"></div>
+          <p className="text-slate-500 max-w-5xl mx-auto text-lg leading-relaxed font-medium">
+            <span className='font-bold text-[#005DAA]'>Neel Technologies</span> has established itself as a trusted destination for <span className='font-bold text-[#F39200]'>professional IT training in Bangalore.</span> Our goal is to provide quality technical education with practical exposure that helps<span className='font-bold text-[#005DAA]'>students build strong careers in the IT industry.</span>
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">

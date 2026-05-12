@@ -64,7 +64,7 @@ const PaymentSuccess = () => {
       if (!orderId) {
         setStatus("Invalid payment ❌");
         setTimeout(() => {
-          window.location.href = "/active-directory";
+          window.location.href = "/active-directory-training-in-bangalore";
         }, 2000);
         return;
       }
@@ -102,7 +102,7 @@ const PaymentSuccess = () => {
           localStorage.removeItem("orderId");
 
           setTimeout(() => {
-            window.location.href = "/active-directory";
+            window.location.href = "/active-directory-training-in-bangalore";
           }, 2000);
 
           return;
@@ -118,7 +118,7 @@ const PaymentSuccess = () => {
         setStatus("Error verifying payment ❌");
 
         setTimeout(() => {
-          window.location.href = "/active-directory";
+          window.location.href = "/active-directory-training-in-bangalore";
         }, 2000);
       }
     };
