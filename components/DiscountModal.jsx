@@ -254,7 +254,13 @@ const DiscountModal = ({ onCloseComplete }) => {
           </div>
 
           <button
-            onClick={handlePayment}
+            // onClick={handlePayment}
+            onClick={() =>
+              window.open(
+                "https://wa.me/916361866299?text=I%20want%20to%20join%20the%20Active%20Directory%20course.",
+                "_blank"
+              )
+            }
             className="w-full py-5 bg-[#005DAA] text-white rounded-2xl font-black text-sm shadow-[0_15px_30px_rgba(0,93,170,0.3)] hover:bg-slate-900 transition-all transform hover:-translate-y-1 flex items-center justify-center space-x-3 group border-none cursor-pointer"
           >
             <div className="flex items-center gap-2">

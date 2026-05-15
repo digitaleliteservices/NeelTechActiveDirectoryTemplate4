@@ -116,7 +116,13 @@ const Navbar = ({ isBannerVisible = false }) => {
               // onClick={() =>
               //   window.open("https://chat.whatsapp.com/I0yVSOKX6DRIfMsvlcBN76")
               // }
-              onClick={handlePayment}
+              // onClick={handlePayment}
+              onClick={() =>
+                window.open(
+                  "https://wa.me/916361866299?text=I%20want%20to%20join%20the%20Active%20Directory%20course.",
+                  "_blank"
+                )
+              }
               className="bg-[#005DAA] text-white px-8 py-3 rounded-2xl font-black text-xs uppercase tracking-widest shadow-[0_15px_30px_rgba(0,93,170,0.2)] hover:bg-[#F39200] hover:shadow-[0_15px_30px_rgba(243,146,0,0.2)] transition-all transform hover:-translate-y-1 active:scale-95 outline-none border-none cursor-pointer"
             >
               <span className="flex items-center gap-3 justify-center">
@@ -143,7 +149,13 @@ const Navbar = ({ isBannerVisible = false }) => {
               // onClick={() =>
               //   window.open("https://chat.whatsapp.com/I0yVSOKX6DRIfMsvlcBN76")
               // }
-              onClick={handlePayment}
+              // onClick={handlePayment}
+              onClick={() =>
+                window.open(
+                  "https://wa.me/916361866299?text=I%20want%20to%20join%20the%20Active%20Directory%20course.",
+                  "_blank"
+                )
+              }
               className="bg-[#005DAA] text-white px-4 py-1 rounded-2xl font-black text-xs uppercase tracking-widest shadow-[0_15px_30px_rgba(0,93,170,0.2)] hover:bg-[#F39200] hover:shadow-[0_15px_30px_rgba(243,146,0,0.2)] transition-all transform hover:-translate-y-1 active:scale-95 outline-none border-none cursor-pointer"
             >
               <span className="flex flex-col items-center justify-center">
@@ -195,7 +207,13 @@ const Navbar = ({ isBannerVisible = false }) => {
               // onClick={() =>
               //   window.open("https://chat.whatsapp.com/I0yVSOKX6DRIfMsvlcBN76")
               // }
-              onClick={handlePayment}
+              // onClick={handlePayment}
+              onClick={() =>
+                window.open(
+                  "https://wa.me/916361866299?text=I%20want%20to%20join%20the%20Active%20Directory%20course.",
+                  "_blank"
+                )
+              }
               className="bg-[#005DAA] text-white px-8 py-3 rounded-2xl font-black text-xs uppercase tracking-widest shadow-[0_15px_30px_rgba(0,93,170,0.2)] hover:bg-[#F39200] hover:shadow-[0_15px_30px_rgba(243,146,0,0.2)] transition-all transform hover:-translate-y-1 active:scale-95 outline-none border-none cursor-pointer"
             >
               <span className="flex items-center gap-3 justify-center">
